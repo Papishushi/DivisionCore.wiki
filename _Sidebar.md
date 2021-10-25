@@ -1,3 +1,0 @@
-* oiokkoiii
-* fffff
-    *  dffdff
