@@ -1,4 +1,4 @@
-## Welcome to Division Documentation!
+### Welcome to Division Documentation!
 
 The following documentation contains details of the scripting API that Division provides. To use this information, you should be familiar with the basic theory and practice of scripting in C++.
 
