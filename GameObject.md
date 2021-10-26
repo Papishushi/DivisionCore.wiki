@@ -54,12 +54,12 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 ### Constructors & Destructors
 | Function | Description     |
 |-----------------|-------------------------------------|
-| Object| Initialize instance properties, add id-instance pair to idInstanceDictionary. |
-| ~Object| Remove id-instance pair from idInstanceDictionary. |
+| `GameObject`| Initialize instance properties, register this GameObject in `instancedGameObjects`. |
+| `~GameObject`| Remove this GameObject from `instancedGameObjects`. |
 ### Operators
 | Operator| Description     |
 |-----------------|-------------------------------------|
-| -| Does the object exist? |
-| !| Does the object not exist? |
-| operator!=| Compares if two objects refer to a different object. |
-| operator==| Compares two object references to see if they refer to the same object. |
+| `-`| Does the GameObject exist? |
+| `!`| Does the GameObject not exist? |
+| `operator!=`| Compares if two GameObject refer to a different GameObject. |
+| `operator==`| Compares two GameObject references to see if they refer to the same GameObject. |
