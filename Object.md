@@ -1,10 +1,20 @@
 ## `template <typename T> class Object`
 > namespace `DivisionCore::Core`
 
-Base class for all objects Division can reference. Object<T> is the base class of all built-in Division objects. Is a generic class so is able to upcast it's static methods.
+Base class for all objects Division can reference. Object<T> is the base class of all built-in Division objects. Is a generic class so is able to upcast it's static methods.   
+When inheriting from object you must pass the type of the recently created class as T in Object\<T>
+    
+    #include "Object.h"
 
-Although Object is a class it is not intended to be used widely in script. However as an example Object<T> could be used to cast any object used by Division into a common type.
+    namespace Example
+    {
+        class Test : DivisionCore::Core::Object<Test>
+        {
+           //Your stuff
+        }
+    }
 
+Although Object is a class it is not intended to be used widely in script. However as an example Object<T> could be used to cast any object used by Division into a common type. Object can also be used to seemingly expand the capacities of Division, integrating the new functionality with other modules. 
 
 ***
 
