@@ -1,7 +1,7 @@
 ## `template <typename T> class Object`
 > namespace `DivisionCore::Core`
 
-Base class for all objects Division can reference. Object<T> is the base class of all built-in Division objects.  
+Base class for all objects Division can reference. Object<T> is the base class of all built-in Division objects. Is a generic class so is able to upcast it's static methods.
 
 Although Object is a class it is not intended to be used widely in script. However as an example Object<T> could be used to cast any object used by Division into a common type.
 
@@ -38,6 +38,9 @@ Although Object is a class it is not intended to be used widely in script. Howev
 |-----------------|-------------------------------------|
 | Instantiate | Clones the original and returns the clone. |
 | Destroy      | Destroy the input instance.    |
+### Static Generic Methods 
+| Method | Description     |
+|-----------------|-------------------------------------|
 | ExpandAddArray       | Expand and add an element to an array.            |
 | FindObjectOfType | Find an instance of type Type.            |
 | FindObjectsOfType | Find all the instances of type Type.             |
