@@ -1,1 +1,2 @@
-## `DivisionCore::Core::BehaviourSystem::Component : Object<Component>`
+## `DivisionCore::Core::BehaviourSystem::Component` inherits from `DivisionCore::Core::Object<T>`
+          
