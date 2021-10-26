@@ -8,7 +8,7 @@
     * BehaviourSystem `namespace`
       * [Component](https://github.com/Papishushi/DivisionCore/wiki/Component)`class`
       * [Behaviour](https://github.com/Papishushi/DivisionCore/wiki/Behaviour)`class`
-      * [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/)`class`
+      * [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/RunningBehaviour)`class`
     * SceneManager `namespace`
       * [Scene](https://github.com/Papishushi/DivisionCore/wiki/Scene)`class`
   * Vectors `namespace`
