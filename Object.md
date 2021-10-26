@@ -10,7 +10,7 @@ When inheriting from object you must pass the type of the recently created class
     {
         class Test : DivisionCore::Core::Object<Test>
         {
-           //Your stuff
+           //Your stuff...
         }
     }
 
