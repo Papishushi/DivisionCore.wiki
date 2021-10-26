@@ -1,2 +1,2 @@
-## `DivisionCore::Core::EntitySystem::class GameObject` 
-> inherits from `DivisionCore::Core::Object<T>`
+## `class GameObject` 
+> namespace `DivisionCore::Core::EntitySystem` inherits from `DivisionCore::Core::Object<T>` 
