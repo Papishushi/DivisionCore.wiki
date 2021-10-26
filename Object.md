@@ -9,13 +9,38 @@ Although Object is a class it is not intended to be used widely in script. Howev
 ***
 
 ### Type Definitions
-| byte         | Synonymous for uint8_t      |
+| typedef | Description     |
 |--------------|------------------------------|
+| byte         | Synonymous for uint8_t      |
 | dynamic_byte | Synonymous for uint_least8_t |
 ### Private Properties
+| Property | Description     |
+|--------------|------------------------------|
+| instanceID   | This is the object identification number for the current instance. To publicly access instanceID use GetInstanceID()     |
 ### Static Private Properties
+| Property | Description     |
+|--------------|------------------------------|
+| idInstanceDictionary | It is used to keep fast track of the related instanced objects and instanceID. To publicly access idInstanceDictionary use FindObjectOfType() or FindObjectsOfType()  |
+| hideFlagsLookupTable | A simple string to HideFlags conversion lookup table. |
 ### Public Properties
+| Property | Description     |
+|--------------|------------------------------|
+| hideFlags   | HideFlags current state of the instance.      |
+| name | The name of the instance. |
 ### Public Methods
+| Method | Description     |
+|-----------------|-------------------------------------|
+| GetInstanceID() | Returns the instance identificator. |
+| ToString      | Return the name of the instance.    |
+| ToJson        | Serialize your instance.            |
 ### Static Methods
+| Method | Description     |
+|-----------------|-------------------------------------|
+| Instantiate | Clones the original and returns the clone. |
+| Destroy      | Destroy the input instance.    |
+| ExpandAddArray       | Expand and add an element to an array.            |
+| FindObjectOfType | Find an instance of type Type.            |
+| FindObjectsOfType | Find all the instances of type Type.             |
+
 ### Constructors & Destructors
 ### Operators
