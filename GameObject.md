@@ -34,23 +34,32 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 | `SendMessageChildren`| This is an event trigger for all [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/RunningBehaviour) of this GameObject's children in hierarchy. Requires a reference to a [MessageArgs](https://github.com/Papishushi/DivisionCore/wiki/MessageArgs) instance. See [sigslot](http://sigslot.sourceforge.net/) for more info. |
 | `SendMessageParent`| This is an event trigger for all [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/RunningBehaviour) of this GameObject's parent in hierarchy. Requires a reference to a [MessageArgs](https://github.com/Papishushi/DivisionCore/wiki/MessageArgs) instance. See [sigslot](http://sigslot.sourceforge.net/) for more info. |
 
-### Public Methods
+### Inline Public Methods
 | Method | Description     |
 |-----------------|-------------------------------------|
-| GetInstanceID() | Returns the instance identificator. |
-| ToString      | Return the name of the instance.    |
-| ToJson        | Serialize your instance.            |
+| `activeSelf`| Call this method to read `isActive` in a public manner. |
+| `SetActive`| Call this method to set the value of `isActive` in a public manner. |
+| `CompareTag`| Compare this GameObject tag with another tag. |
+### Public Generic Methods 
+| Method | Description     |
+|-----------------|-------------------------------------|
+|`AddComponent`| Add a component of type T to this GameObject.|
+|`DestroyComponent`| Destroy the pointer to a component of this GameObject of type T.|
+|`TryGetComponent`| Check if the type of component exists. If true the method returns true and the component as an out parameter. In the other hand return false and nullptr as the out parameter.|
+|`GetComponent`| Get a component of type T in this GameObject.|
+|`GetComponentInChildren`| Get a component of type T in this GameObject's childrens.|
+|`GetComponentInParent`|Get a component of type T in this GameObject's parent.|
+|`GetComponents`|Get all components of type T in this GameObject.|
+|`GetComponentsInChildren`| Get all components of type T in this GameObject's childrens.|
+|`GetComponentsInParent`|Get all components of type T in this GameObject's parent.|
 ### Static Methods
 | Method | Description     |
 |-----------------|-------------------------------------|
-| Instantiate | Clones the original and returns the clone. |
-| Destroy      | Destroy the input instance.    |
-### Static Generic Methods 
-| Method | Description     |
-|-----------------|-------------------------------------|
-| ExpandAddArray       | Expand and add an element to an array.            |
-| FindObjectOfType | Find an instance of type Type.            |
-| FindObjectsOfType | Find all the instances of type Type.             |
+|`CreatePrimitive`| Instantiate a default primitive described in enum class [PrimitiveType](https://github.com/Papishushi/DivisionCore/wiki/PrimitiveType)|
+|`Find`| Find a GameObject by name. Return nullptr if none was found.|
+|`FindGameObjectsWithTag`| Find all GameObjects tagged tag. Return nullptr if none was found.|
+|`FindWithTag`| Find a GameObject tagged tag. Return nullptr if none was found.|
+
 ### Constructors & Destructors
 | Function | Description     |
 |-----------------|-------------------------------------|
