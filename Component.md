@@ -1,0 +1,1 @@
+## `DivisionCore::Core::BehaviourSystem::Component : Object<Component>`
