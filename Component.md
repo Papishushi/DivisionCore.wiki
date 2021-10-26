@@ -1,2 +1,3 @@
-## `DivisionCore::Core::BehaviourSystem::Component` inherits from `DivisionCore::Core::Object<T>`
+## `class Component`
+> namespace `DivisionCore::Core::BehaviourSystem` inherits from `DivisionCore::Core::Object<T>` 
           
