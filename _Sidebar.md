@@ -2,6 +2,8 @@
 * DivisionCore `namespace`
   * Core `namespace`
     * [Object](https://github.com/Papishushi/DivisionCore/wiki/Object)`template class`
+    * [MessageArgs](https://github.com/Papishushi/DivisionCore/wiki/MessageArgs)`enum class`
+    * [HideFlags](https://github.com/Papishushi/DivisionCore/wiki/HideFlags)`enum class`
     * EntitySystem `namespace`
       * [GameObject](https://github.com/Papishushi/DivisionCore/wiki/GameObject)`class`
       * [Entity](https://github.com/Papishushi/DivisionCore/wiki/Entity)`class`
