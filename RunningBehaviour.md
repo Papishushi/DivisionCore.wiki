@@ -1,0 +1,2 @@
+## `class RunningBehaviour` 
+> namespace `DivisionCore::Core::BehaviourSystem` inherits from [`DivisionCore::Core::BehaviourSystem::Behaviour`](https://github.com/Papishushi/DivisionCore/wiki/Behaviour)
