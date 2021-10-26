@@ -1,1 +1,1 @@
-## `DivisionCore::template <typename T> class Object`
+## `DivisionCore::Core::template <typename T> class Object`
