@@ -1,16 +1,16 @@
 # API Index
 * DivisionCore `namespace`
   * Core `namespace`
-    * Object `template class`
+    * [Object](https://github.com/Papishushi/DivisionCore/wiki/Object)`template class`
     * EntitySystem `namespace`
-      * GameObject `class`
-      * Entity `class`
+      * [GameObject](https://github.com/Papishushi/DivisionCore/wiki/GameObject)`class`
+      * [Entity](https://github.com/Papishushi/DivisionCore/wiki/Entity)`class`
     * BehaviourSystem `namespace`
-      * Component `class`
-      * Behaviour `class`
-      * RunningBehaviour `class`
+      * [Component](https://github.com/Papishushi/DivisionCore/wiki/Component)`class`
+      * [Behaviour](https://github.com/Papishushi/DivisionCore/wiki/Behaviour)`class`
+      * [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/)`class`
     * SceneManager `namespace`
-      * Scene `class`
+      * [Scene](https://github.com/Papishushi/DivisionCore/wiki/Scene)`class`
   * Vectors `namespace`
-    * Vector2 `struct`
-    * Vector3Euler `struct`
+    * [Vector2](https://github.com/Papishushi/DivisionCore/wiki/Vector2)`struct`
+    * [Vector3Euler](https://github.com/Papishushi/DivisionCore/wiki/Vector3Euler)`struct`
