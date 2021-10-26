@@ -24,7 +24,7 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 | Property | Description     |
 |--------------|------------------------------|
 | `activeInHierarchy`| Is this GameObject active in hierarchy? Read & edit.      |
-| `isStatic`| Is this GameObject marked ad static? Read & edit.   |
+| `isStatic`| Is this GameObject marked as static? Read & edit.   |
 | `layer`| The current layer in which this GameObject is located. |
 | `scene`| The scene of this GameObject. |
 | `sceneCullingMask`| Scene culling mask used to determine which scene to render the GameObject in. |
