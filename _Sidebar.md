@@ -7,10 +7,10 @@
       * [Entity](https://github.com/Papishushi/DivisionCore/wiki/Entity)`class`
     * BehaviourSystem `namespace`
       * [Component](https://github.com/Papishushi/DivisionCore/wiki/Component)`class`
-      * Components `namespace`
-        * [Transform](https://github.com/Papishushi/DivisionCore/wiki/Transform)`class`
       * [Behaviour](https://github.com/Papishushi/DivisionCore/wiki/Behaviour)`class`
       * [RunningBehaviour](https://github.com/Papishushi/DivisionCore/wiki/RunningBehaviour)`class`
+      * Components `namespace`
+        * [Transform](https://github.com/Papishushi/DivisionCore/wiki/Transform)`class`
     * SceneManager `namespace`
       * [Scene](https://github.com/Papishushi/DivisionCore/wiki/Scene)`class`
   * Vectors `namespace`
