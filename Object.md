@@ -41,6 +41,15 @@ Although Object is a class it is not intended to be used widely in script. Howev
 | ExpandAddArray       | Expand and add an element to an array.            |
 | FindObjectOfType | Find an instance of type Type.            |
 | FindObjectsOfType | Find all the instances of type Type.             |
-
 ### Constructors & Destructors
+| Function | Description     |
+|-----------------|-------------------------------------|
+| Object| Initialize instance properties, add id-instance pair to idInstanceDictionary. |
+| ~Object| Remove id-instance pair from idInstanceDictionary. |
 ### Operators
+| Operator| Description     |
+|-----------------|-------------------------------------|
+| -| Does the object exist? |
+| !| Does the object not exist? |
+| operator!=| Compares if two objects refer to a different object. |
+| operator==| Compares two object references to see if they refer to the same object. |
