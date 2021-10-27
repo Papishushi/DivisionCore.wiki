@@ -1,6 +1,10 @@
 ## `struct MessageArgs` 
 > namespace `DivisionCore::Core`
 
+This is an structure used to supply information in a Message method call. See [GameObject](https://github.com/Papishushi/DivisionCore/wiki/MessageArgs) for more information on Message methods. 
+ 
+Use example:
+
     #include "RunningBehaviour.h"
 
     namespace Example
