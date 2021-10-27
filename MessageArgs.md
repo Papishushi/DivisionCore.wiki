@@ -1,7 +1,7 @@
 ## `struct MessageArgs` 
 > namespace `DivisionCore::Core`
 
-This is an structure used to supply information in a Message method call. See [GameObject](https://github.com/Papishushi/DivisionCore/wiki/GameObject) for more information on Message methods. 
+This is an structure used to supply information in a Message property call. See [GameObject](https://github.com/Papishushi/DivisionCore/wiki/GameObject) for more information on Message properties. 
  
 Use example:
 
@@ -34,4 +34,4 @@ Use example:
  ### Constructors & Destructors
 | Function| Description     |
 |--------------|------------------------------|
-|`MessageArgs`| Initializes all the parameters of MessageArgs.|
+|`MessageArgs`| Initializes all the parameters of MessageArgs based on the input parameters.|
