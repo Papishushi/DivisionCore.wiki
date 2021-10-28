@@ -1,5 +1,5 @@
  ## `namespace EntitySystem`
-> `namespace DivisionCore::Core`
+> namespace `DivisionCore::Core`
 
 
 ***
