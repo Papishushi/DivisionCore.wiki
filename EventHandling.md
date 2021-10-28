@@ -1,6 +1,7 @@
  ## `namespace EventHandling`
 > namespace `DivisionCore::Core`
 
+This is the namespace containing the necessary tools to use events in Division.
 
 ***
 
