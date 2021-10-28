@@ -1,6 +1,7 @@
  ## `namespace Vectors`
 > namespace `DivisionCore`
 
+This namespace contains Vector classes.
 
 ***
 
