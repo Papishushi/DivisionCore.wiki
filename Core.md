@@ -1,3 +1,10 @@
+## `namespace Core`
+> namespace `DivisionCore`
+
+
+***
+
+
   * [Object](https://github.com/Papishushi/DivisionCore/wiki/Object) `template class`
   * [HideFlags](https://github.com/Papishushi/DivisionCore/wiki/HideFlags) `enum class`
   * [PrimitiveType](https://github.com/Papishushi/DivisionCore/wiki/PrimitiveType) `enum class`
