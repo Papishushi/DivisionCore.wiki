@@ -16,6 +16,9 @@
         * [Transform](https://github.com/Papishushi/DivisionCore/wiki/Transform)`class`
     * SceneManager `namespace`
       * [Scene](https://github.com/Papishushi/DivisionCore/wiki/Scene)`class`
-  * Vectors `namespace`
+    * EventHandling `namespace`
+      * [EventEmitter](https://github.com/Papishushi/DivisionCore/wiki/EventEmitter)`template class`
+      * [EventObserver](https://github.com/Papishushi/DivisionCore/wiki/EventObserver)`template class` 
+ * Vectors `namespace`
     * [Vector2](https://github.com/Papishushi/DivisionCore/wiki/Vector2)`struct`
     * [Vector3Euler](https://github.com/Papishushi/DivisionCore/wiki/Vector3Euler)`struct`
