@@ -1,6 +1,7 @@
  ## `namespace BehaviourSystem`
 > namespace `DivisionCore::Core`
 
+You will find all the classes related to behaviours on GameObjects in this namespace.
 
 ***
 
