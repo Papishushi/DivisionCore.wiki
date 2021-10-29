@@ -19,6 +19,7 @@
     * [EventHandling](https://github.com/Papishushi/DivisionCore/wiki/EventHandling) `namespace`
       * [EventEmitter](https://github.com/Papishushi/DivisionCore/wiki/EventEmitter) `template class`
       * [EventObserver](https://github.com/Papishushi/DivisionCore/wiki/EventObserver) `template class` 
+      * [EventHandler](https://github.com/Papishushi/DivisionCore/wiki/EventHandler) `struct` 
  * [Vectors](https://github.com/Papishushi/DivisionCore/wiki/Vectors) `namespace`
     * [Vector2](https://github.com/Papishushi/DivisionCore/wiki/Vector2)`struct`
     * [Vector3Euler](https://github.com/Papishushi/DivisionCore/wiki/Vector3Euler)`struct`
