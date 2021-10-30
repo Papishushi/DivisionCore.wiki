@@ -20,6 +20,7 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 | Method | Description     |
 |--------------|------------------------------|
 | `UpdateMessageLink`|  Updates all the event links associated with this GameObject. See [EventHandling](https://github.com/Papishushi/DivisionCore/wiki/EventHandling) for more info.
+### Public Properties
 | Property | Description     |
 |--------------|------------------------------|
 | `activeInHierarchy`| Is this GameObject active in hierarchy? Read & edit.      |
@@ -62,7 +63,7 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 ### Constructors & Destructors
 | Function | Description     |
 |-----------------|-------------------------------------|
-| `GameObject`| Initialize instance properties, register this GameObject in `instancedGameObjects`. |
+| `GameObject`| Initialize instance properties, register this GameObject in `instancedGameObjects`. Initialize all message links. |
 | `~GameObject`| Remove this GameObject from `instancedGameObjects`. |
 ### Operators
 | Operator| Description     |
