@@ -1,6 +1,7 @@
 ## `namespace Core`
 > namespace `DivisionCore`
 
+This is the namespace containing the vast majority of tools from Division.
 
 ***
 
