@@ -23,3 +23,4 @@
   * [EventHandling](https://github.com/Papishushi/DivisionCore/wiki/EventHandling) `namespace`
     * [EventEmitter](https://github.com/Papishushi/DivisionCore/wiki/EventEmitter) `template class`
     * [EventObserver](https://github.com/Papishushi/DivisionCore/wiki/EventObserver) `template class` 
+    * [EventHandler](https://github.com/Papishushi/DivisionCore/wiki/EventHandler) `struct` 
