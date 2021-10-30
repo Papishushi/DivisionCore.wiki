@@ -1,6 +1,7 @@
  ## `namespace EntitySystem`
 > namespace `DivisionCore::Core`
 
+This namespace contains the objects representing ingame entities.
 
 ***
 
