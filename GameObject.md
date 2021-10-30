@@ -16,11 +16,10 @@ To get access to a GameObject component use `GetComponent<Type>()` or another of
 | Property | Description     |
 |--------------|------------------------------|
 | `instancedGameObjects`|  The complete list of instanced GameObjects.  |
-### Private Methods
+### Protected Methods
 | Method | Description     |
 |--------------|------------------------------|
-| `UpdateMessageLink`|  Updates all the event links associated with this GameObject. See [sigslot](http://sigslot.sourceforge.net/) for more info.|
-### Public Properties
+| `UpdateMessageLink`|  Updates all the event links associated with this GameObject. See [EventHandling](https://github.com/Papishushi/DivisionCore/wiki/EventHandling) for more info.
 | Property | Description     |
 |--------------|------------------------------|
 | `activeInHierarchy`| Is this GameObject active in hierarchy? Read & edit.      |
