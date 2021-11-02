@@ -19,7 +19,13 @@ Base class for all behaviours, it can be used to create non auto-updated compone
  ### Public Generic Method
 | Method| Description     |
 |--------------|------------------------------|
-
+|`TryGetComponent`| Check if the type of component exists. If true the method returns true and the component as an out parameter. In the other hand return false and nullptr as the out parameter. This is the same as `gameObject->TryGetComponent<T>(T&)`.|
+|`GetComponent`| Get a component of type T in this GameObject. This is the same as `gameObject->GetComponent<T>()`.|
+|`GetComponentInChildren`| Get a component of type T in this GameObject's childrens. This is the same as `gameObject->GetComponentInChildren<T>()`.|
+|`GetComponentInParent`|Get a component of type T in this GameObject's parent. This is the same as `gameObject->GetComponentInParent<T>()`.|
+|`GetComponents`|Get all components of type T in this GameObject. This is the same as `gameObject->GetComponents<T>()`.|
+|`GetComponentsInChildren`| Get all components of type T in this GameObject's childrens. This is the same as `gameObject->GetComponentsInChildren<T>()`.|
+|`GetComponentsInParent`|Get all components of type T in this GameObject's parent. This is the same as `gameObject->GetComponentsInParent<T>()`.|
  ### Constructors & Destructors
 | Function| Description     |
 |--------------|------------------------------|
