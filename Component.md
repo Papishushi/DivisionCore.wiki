@@ -16,6 +16,10 @@ Base class for all behaviours, it can be used to create non auto-updated compone
 |`SendMessageLocal`| This is equal to `gameObject->SendMessageLocal.Emit(GameObject*, MessageArgs*)`.|
 |`SendMessageParent`| This is equal to `gameObject->SendMessageParent.Emit(GameObject*, MessageArgs*)`.|
 |`SendMessageChildren`| This is equal to `gameObject->SendMessageChildren.Emit(GameObject*, MessageArgs*)`.|
+ ### Public Generic Method
+| Method| Description     |
+|--------------|------------------------------|
+
  ### Constructors & Destructors
 | Function| Description     |
 |--------------|------------------------------|
